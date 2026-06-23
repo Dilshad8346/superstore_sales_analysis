@@ -21,15 +21,15 @@ An end-to-end exploratory data analysis of a US retail store's sales, covering *
 
 **Monthly sales trend (2015–2018)**
 
-![Monthly Trend](images/monthly_trend.png)
+![Monthly Trend](monthly_trend.png)
 
 **Seasonality — sales by month (Q4 highlighted)**
 
-![Seasonality](images/seasonality.png)
+![Seasonality](seasonality.png)
 
 **Sales by category**
 
-![Category](images/category.png)
+![Category](category.png)
 
 *(Full set of 9 charts is inside the notebook.)*
 
